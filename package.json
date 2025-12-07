@@ -1,0 +1,21 @@
+{
+  "name": "thermoguard-solutions",
+  "version": "1.0.0",
+  "description": "ThermoGuard Solutions - Professional Insulation Services",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "insulation",
+    "spray-foam",
+    "cloudflare-workers"
+  ],
+  "author": "ThermoGuard Solutions",
+  "license": "ISC",
+  "devDependencies": {
+    "sharp": "^0.34.5",
+    "wrangler": "^4.0.0"
+  }
+}

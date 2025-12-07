@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "thermoguard-leads-worker",
+  "main": "src/index.js",
+  "compatibility_date": "2024-12-01",
+  "account_id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "thermoguard-leads-db",
+      "database_id": "YOUR_D1_DATABASE_ID"
+    }
+  ],
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS"
+  }
+}

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Wrangler - DO NOT COMMIT with account/database IDs
+.wrangler/
+.dev.vars
+wrangler.jsonc
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+.cache/
+
+# Image backups and source files
+*.backup
+ThermoGuardLLC/
+
+# Generated scripts (optional - keep if you want them in repo)
+# optimize-images.js
+# compress-images.js
+# compress-with-sharp.js
