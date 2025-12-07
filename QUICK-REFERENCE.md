@@ -2,10 +2,10 @@
 
 ## Essential Information
 
-**Database ID**: `ef7b5862-c166-4eef-aa04-021acf02edbe`
-**Account ID**: `ff3c5e2beaea9f85fee3200bfe28da16`
 **Project Name**: `thermoguard-solutions`
 **Phone**: 580-931-2430
+
+> **Note**: Account ID and Database ID are in your local `wrangler.jsonc` file (not in repo)
 
 ## Quick Commands
 

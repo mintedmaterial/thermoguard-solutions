@@ -4,11 +4,11 @@ Professional insulation services website built with Cloudflare Workers and D1 Da
 
 ## Project Information
 
-- **Account ID**: ff3c5e2beaea9f85fee3200bfe28da16
 - **Pages Project**: thermoguard-solutions
 - **Worker Name**: thermoguard-leads-worker
 - **D1 Database**: thermoguard-leads-db
-- **Database ID**: ef7b5862-c166-4eef-aa04-021acf02edbe
+
+> **Note**: Account ID and Database ID are configured in `wrangler.jsonc` (not committed to repo for security)
 
 ## Project Structure
 

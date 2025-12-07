@@ -4,7 +4,7 @@
 
 ### Database Setup
 - ✅ D1 Database created: `thermoguard-leads-db`
-- ✅ Database ID: `ef7b5862-c166-4eef-aa04-021acf02edbe`
+- ✅ Database ID configured in `wrangler.jsonc`
 - ✅ Schema initialized with leads table
 - ✅ Remote database tested and working
 
@@ -138,10 +138,10 @@ npx wrangler deploy
 
 ## Quick Reference
 
-**Database ID**: ef7b5862-c166-4eef-aa04-021acf02edbe
-**Account ID**: ff3c5e2beaea9f85fee3200bfe28da16
 **Phone**: 580-931-2430
 **Service Areas**: Valliant OK, Hugo OK, Idabel OK, Paris TX, De Queen AR
+
+> **Note**: Account ID and Database ID are in your local `wrangler.jsonc` (not committed)
 
 ## Support Resources
 

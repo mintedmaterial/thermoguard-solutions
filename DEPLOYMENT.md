@@ -6,7 +6,7 @@ Your ThermoGuard Solutions website is ready to deploy!
 
 ### What's Already Done:
 
-1. ✅ D1 Database created: `thermoguard-leads-db` (ID: ef7b5862-c166-4eef-aa04-021acf02edbe)
+1. ✅ D1 Database created: `thermoguard-leads-db`
 2. ✅ Database schema initialized with leads table
 3. ✅ All code files created and configured
 4. ✅ SEO optimization implemented
